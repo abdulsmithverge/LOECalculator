@@ -1,5 +1,49 @@
 [
   {
+    "id": "1796331468798",
+    "name": "Civilla DRAFT 2027",
+    "totalMonths": 12,
+    "billingAmount": 250000,
+    "notes": "HR\nLeadership\nHiring",
+    "roles": [
+      {
+        "id": "mh1i5r",
+        "type": "hourly",
+        "title": "Client Lead/ Account Lead",
+        "resource": "Eloise",
+        "hours": 500,
+        "rate": 120,
+        "monthlyFee": 0,
+        "months": 12,
+        "notes": ""
+      },
+      {
+        "id": "it88ng",
+        "type": "hourly",
+        "title": "Senior Recruiter",
+        "resource": "TBD",
+        "hours": 300,
+        "rate": 100,
+        "monthlyFee": 0,
+        "months": 6,
+        "notes": ""
+      },
+      {
+        "id": "2r2g9n",
+        "type": "hourly",
+        "title": "Senior HR Consultant",
+        "resource": "TBD",
+        "hours": 500,
+        "rate": 100,
+        "monthlyFee": 0,
+        "months": 12,
+        "notes": ""
+      }
+    ],
+    "author": "Eloise",
+    "savedAt": "Dec 3, 2026"
+  },
+  {
     "id": "1793658878843",
     "name": "Civilla Montana Researcher",
     "totalMonths": 1,
