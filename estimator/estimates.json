@@ -1,5 +1,49 @@
 [
   {
+    "id": "1796672147494",
+    "name": "Civilla DRAFT 2027 v2",
+    "totalMonths": 12,
+    "billingAmount": 225000,
+    "notes": "",
+    "roles": [
+      {
+        "id": "ydo0jh",
+        "type": "hourly",
+        "title": "Client and Account Lead",
+        "resource": "Eloise Thome",
+        "hours": 382,
+        "rate": 120,
+        "monthlyFee": 0,
+        "months": 12,
+        "notes": ""
+      },
+      {
+        "id": "48mzyr",
+        "type": "hourly",
+        "title": "Senior HRBP Consultant",
+        "resource": "TBD",
+        "hours": 400,
+        "rate": 105,
+        "monthlyFee": 0,
+        "months": 9,
+        "notes": ""
+      },
+      {
+        "id": "50mwrx",
+        "type": "hourly",
+        "title": "Senior Recruiter",
+        "resource": "TBD",
+        "hours": 322,
+        "rate": 100,
+        "monthlyFee": 0,
+        "months": 8,
+        "notes": ""
+      }
+    ],
+    "author": "Eloise",
+    "savedAt": "Dec 7, 2026"
+  },
+  {
     "id": "1796672130856",
     "name": "Civilla DRAFT 2027 v2",
     "totalMonths": 12,
