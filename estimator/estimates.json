@@ -3,7 +3,7 @@
     "id": "1796670769950",
     "name": "Civilla DRAFT 2027 v1",
     "totalMonths": 12,
-    "billingAmount": 178000,
+    "billingAmount": 142000,
     "notes": "HR\nLeadership",
     "roles": [
       {
@@ -11,8 +11,8 @@
         "type": "hourly",
         "title": "Client Lead/ Account Lead",
         "resource": "Eloise",
-        "hours": 480,
-        "rate": 142.6,
+        "hours": 382,
+        "rate": 120,
         "monthlyFee": 0,
         "months": 12,
         "notes": ""
@@ -23,7 +23,7 @@
         "title": "Senior HRBP Consultant",
         "resource": "TBD",
         "hours": 360,
-        "rate": 100,
+        "rate": 105,
         "monthlyFee": 0,
         "months": 9,
         "notes": ""
