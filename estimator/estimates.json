@@ -1,5 +1,49 @@
 [
   {
+    "id": "1797022457954",
+    "name": "Civilla DRAFT 2027 v3",
+    "totalMonths": 12,
+    "billingAmount": 230000,
+    "notes": "all in",
+    "roles": [
+      {
+        "id": "qyg8ly",
+        "type": "hourly",
+        "title": "Account and Client Lead",
+        "resource": "Eloise",
+        "hours": 570,
+        "rate": 120,
+        "monthlyFee": 0,
+        "months": 12,
+        "notes": "I would start higher and taper off as someone else comes in for day to day work in q2/3"
+      },
+      {
+        "id": "8b8490",
+        "type": "hourly",
+        "title": "Senior HRBP",
+        "resource": "TBD",
+        "hours": 299,
+        "rate": 100,
+        "monthlyFee": 0,
+        "months": 6,
+        "notes": ""
+      },
+      {
+        "id": "m0eb8f",
+        "type": "hourly",
+        "title": "Senior Recruiter",
+        "resource": "TBD",
+        "hours": 285,
+        "rate": 100,
+        "monthlyFee": 0,
+        "months": 6,
+        "notes": "5 roles all year"
+      }
+    ],
+    "author": "Eloise",
+    "savedAt": "Dec 11, 2026"
+  },
+  {
     "id": "1797022263235",
     "name": "Civilla DRAFT 2027 v2",
     "totalMonths": 5,
