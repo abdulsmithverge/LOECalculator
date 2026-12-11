@@ -1,5 +1,38 @@
 [
   {
+    "id": "1797022263235",
+    "name": "Civilla DRAFT 2027 v2",
+    "totalMonths": 5,
+    "billingAmount": 80000,
+    "notes": "4 roles have been discussed, i'm hedging on 6 months but we could do it quicker",
+    "roles": [
+      {
+        "id": "ydo0jh",
+        "type": "hourly",
+        "title": "Client and Account Lead",
+        "resource": "Eloise Thome",
+        "hours": 150,
+        "rate": 120,
+        "monthlyFee": 0,
+        "months": 5,
+        "notes": ""
+      },
+      {
+        "id": "50mwrx",
+        "type": "hourly",
+        "title": "Senior Recruiter",
+        "resource": "TBD",
+        "hours": 250,
+        "rate": 100,
+        "monthlyFee": 0,
+        "months": 5,
+        "notes": ""
+      }
+    ],
+    "author": "Eloise",
+    "savedAt": "Dec 11, 2026"
+  },
+  {
     "id": "1797022091474",
     "name": "Civilla DRAFT 2027 v2",
     "totalMonths": 5,
