@@ -3,7 +3,7 @@
     "id": "1797022457954",
     "name": "Civilla DRAFT 2027 v3",
     "totalMonths": 12,
-    "billingAmount": 230000,
+    "billingAmount": 240000,
     "notes": "all in",
     "roles": [
       {
@@ -23,7 +23,7 @@
         "title": "Senior HRBP",
         "resource": "TBD",
         "hours": 299,
-        "rate": 100,
+        "rate": 105,
         "monthlyFee": 0,
         "months": 6,
         "notes": ""
@@ -33,15 +33,15 @@
         "type": "hourly",
         "title": "Senior Recruiter",
         "resource": "TBD",
-        "hours": 285,
-        "rate": 100,
+        "hours": 280,
+        "rate": 115,
         "monthlyFee": 0,
-        "months": 6,
+        "months": 7,
         "notes": "5 roles all year"
       }
     ],
     "author": "Eloise",
-    "savedAt": "Dec 11, 2026"
+    "savedAt": "Dec 15, 2026"
   },
   {
     "id": "1797022263235",
