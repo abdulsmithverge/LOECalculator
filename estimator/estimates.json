@@ -1,5 +1,38 @@
 [
   {
+    "id": "1797454572351",
+    "name": "Civilla - P/T Engineer Hire",
+    "totalMonths": 2,
+    "billingAmount": 26000,
+    "notes": "Sourcing and process design for hiring a p/t SW Engineer",
+    "roles": [
+      {
+        "id": "93kiex",
+        "type": "hourly",
+        "title": "Sr. Consultant / REcruiter",
+        "resource": "Daniella",
+        "hours": 80,
+        "rate": 115,
+        "monthlyFee": 0,
+        "months": 2,
+        "notes": ""
+      },
+      {
+        "id": "6p3seo",
+        "type": "hourly",
+        "title": "Client / Account Lead",
+        "resource": "Abdul",
+        "hours": 40,
+        "rate": 147,
+        "monthlyFee": 0,
+        "months": 2,
+        "notes": ""
+      }
+    ],
+    "author": "Abdul Smith",
+    "savedAt": "Dec 16, 2026"
+  },
+  {
     "id": "1797450983439",
     "name": "Inclined Direct Sourcing Q1",
     "totalMonths": 3,
