@@ -1,5 +1,38 @@
 [
   {
+    "id": "1797450983439",
+    "name": "Inclined Direct Sourcing Q1",
+    "totalMonths": 3,
+    "billingAmount": 24000,
+    "notes": "3-4 roles. this cost below is for 4 as a placeholder",
+    "roles": [
+      {
+        "id": "rjbc9c",
+        "type": "hourly",
+        "title": "Account/Client Lead",
+        "resource": "",
+        "hours": 12,
+        "rate": 115,
+        "monthlyFee": 0,
+        "months": 3,
+        "notes": ""
+      },
+      {
+        "id": "jvaajm",
+        "type": "hourly",
+        "title": "Senior Recruiter",
+        "resource": "kaki if avail",
+        "hours": 100,
+        "rate": 100,
+        "monthlyFee": 0,
+        "months": 3,
+        "notes": ""
+      }
+    ],
+    "author": "Eloise",
+    "savedAt": "Dec 16, 2026"
+  },
+  {
     "id": "1797022457954",
     "name": "Civilla DRAFT 2027 v3",
     "totalMonths": 12,
